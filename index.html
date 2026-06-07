@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tetris</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <h1>TETRIS</h1>
+      <p class="subtitle">Classic block puzzle</p>
+    </header>
+
+    <div class="game-card">
+      <div class="score-panel">
+        <span class="score-label">Score</span>
+        <span class="score-value" id="score">0</span>
+      </div>
+
+      <div class="game-area">
+        <div class="canvas-wrap">
+          <canvas id="board" width="300" height="600"></canvas>
+        </div>
+
+        <aside class="controls">
+          <h2>Controls</h2>
+          <ul>
+            <li><kbd>←</kbd> <kbd>→</kbd> Move</li>
+            <li><kbd>↓</kbd> Soft drop</li>
+            <li><kbd>↑</kbd> Rotate</li>
+            <li><kbd>Esc</kbd> Restart <span class="hint">(game over)</span></li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </div>
+  <script src="game.js"></script>
+</body>
+</html>
